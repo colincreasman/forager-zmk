@@ -48,22 +48,22 @@ behaviors = (
     "semi_fixed",
 )
 combos = {
-    "combo_left_paren": ("22 23", "lpar_fixed", None),
-    "combo_right_paren": ("26 27", "rpar_fixed", None),
-    "combo_left_bracket": ("12 13", "lbkt_fixed", None),
-    "combo_right_bracket": ("16 17", "rbkt_fixed", None),
-    "combo_left_brace": ("2 3", "lbrc_fixed", None),
-    "combo_right_brace": ("6 7", "rbrc_fixed", None),
+    "combo_left_paren": ("2 3", "lpar_fixed", None),
+    "combo_right_paren": ("6 7", "rpar_fixed", None),
+    "combo_left_bracket": ("22 23", "lbkt_fixed", None),
+    "combo_right_bracket": ("26 27", "rbkt_fixed", None),
+    "combo_left_brace": ("12 13", "brace_left_hrm", None),
+    "combo_right_brace": ("16 17", "brace_right_hrm", None),
     "combo_minus": ("21 22", "minus_fixed", None),
     "combo_equal": ("27 28", "equal_fixed", None),
-    "combo_underscore": ("1 2", "under_fixed", None),
-    "combo_plus": ("7 8", "plus_fixed", None),
-    "combo_grave": ("10 11", "grave_fixed", None),
-    "combo_tilde": ("18 19", "tilde_fixed", None),
-    "combo_double_quote": ("20 21", "dqt_fixed", None),
+    "combo_underscore": ("11 12", "underscore_hrm", None),
+    "combo_plus": ("17 18", "plus_hrm", None),
+    "combo_grave": ("20 21", "grave_fixed", None),
+    "combo_tilde": ("10 11", "tilde_hrm", None),
+    "combo_double_quote": ("18 19", "quote_hrm", None),
     "combo_single_quote": ("28 29", "sqt_fixed", None),
-    "combo_colon": ("11 12", "colon_fixed", None),
-    "combo_semicolon": ("17 18", "semi_fixed", None),
+    "combo_colon": ("1 2", "colon_fixed", None),
+    "combo_semicolon": ("7 8", "semi_fixed", None),
 }
 
 for keymap in (repo / "boards/shields/forager/forager.keymap",):
@@ -100,4 +100,5 @@ for keymap in (repo / "boards/shields/forager/forager.keymap",):
 zmk = os.environ.get("ZMK_SRC_DIR")
 if not zmk:
     sys.exit("Set ZMK_SRC_DIR to the ZMK app directory")
+os.environ.setdefault("ZMK_EXTRA_MODULES", str(repo))
 subprocess.run([str(Path(zmk) / "run-test.sh"), str(test_dir)], check=True)
