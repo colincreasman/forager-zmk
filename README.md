@@ -69,6 +69,10 @@ Tap Enter+Backspace for Caps Word; hold the pair for maintenance. Caps Word
 capitalizes letters through punctuation, navigation and editing, ending only on
 Space, Enter (including keypad Enter), Tab, or an explicit toggle off.
 
+L1 changes only the left-hand numpad (`1`–`3` on W/E/R, `4`–`6` on S/D/F,
+`7`–`0` on X/C/V/B) and the I/J/K/L arrow T. Every other L1 binding falls
+through to L0, so letters and punctuation still work while the L1 thumb is held.
+
 # Dongle mode (PandaKB USB dongle)
 
 The keyboard can also run through [PandaKB's ZMK dongle](https://pandakb.com/shop/keyboard-kit/pandakb-zmk-split-keyboard-dongle/)

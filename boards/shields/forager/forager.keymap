@@ -21,7 +21,7 @@
 //   Row 2:    20 21 22 23 24  | 25 26 27 28 29
 //   Thumbs:         30 31     | 32 33
 // The keymap mirrors the Toucan2's, minus its outer pinky columns, its far
-// outer thumbs (quote/GUI and semicolon/GUI; both symbols stay on L1) and
+// outer thumbs (quote/GUI and semicolon/GUI; both symbols have combos) and
 // its trackpad layer.
 #define KEYS_L 0 1 2 3 4 10 11 12 13 14 20 21 22 23 24   // left-hand keys
 #define KEYS_R 5 6 7 8 9 15 16 17 18 19 25 26 27 28 29   // right-hand keys
@@ -393,11 +393,11 @@
             display-name = "NUM";
             bindings = <
         //     ╭───────────┬───────────┬───────────┬───────────┬───────────╮   ╭───────────┬───────────┬───────────┬───────────┬───────────╮
-                &kp ESC     &kp N1      &kp N2      &kp N3      &trans          &trans      &trans      &kp UP      &kp MINUS   &kp EQUAL
+                &trans      &kp N1      &kp N2      &kp N3      &trans          &trans      &trans      &kp UP      &trans      &trans
         //     ├───────────├───────────├───────────├───────────├───────────┤   ├───────────├───────────├───────────├───────────├───────────┤
-                HRML(GRAVE,     N4,         N5,         N6)     &trans          &trans      &kp LEFT    &kp DOWN    &kp RIGHT   &trans
+                &trans      &hmd LCTRL N4 &hmd LALT N5 &hml LGUI N6 &trans     &trans      &kp LEFT    &kp DOWN    &kp RIGHT   &trans
         //     ├───────────├───────────├───────────├───────────├───────────┤   ├───────────├───────────├───────────├───────────├───────────┤
-                &trans      &kp N7      &kp N8      &kp N9      &kp N0          &kp SEMI    &kp SQT     &kp LBKT    &kp RBKT    &trans
+                &trans      &kp N7      &kp N8      &kp N9      &kp N0          &trans      &trans      &trans      &trans      &trans
         //     ╰───────────┴───────────┴───────────├───────────├───────────┼───────────┤   ├───────────├───────────┼───────────┴───────────┴───────────╯
                                                    &trans     &trans          &trans      &trans
         //                                         ╰───────────┴───────────╯   ╰───────────┴───────────╯
