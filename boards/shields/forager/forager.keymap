@@ -310,7 +310,7 @@
         };
         combo_minus {
             timeout-ms = <21>;
-            key-positions = <22 23>;  // C+V
+            key-positions = <20 21>;  // Z+X
             bindings = <&minus_fixed>;
         };
         combo_equal {
@@ -320,8 +320,8 @@
         };
         combo_underscore {
             timeout-ms = <21>;
-            key-positions = <12 13>;  // D+F
-            bindings = <&underscore_hrm LA(LGUI) 0>;
+            key-positions = <10 11>;  // A+S
+            bindings = <&underscore_hrm LS(LCTRL) 0>;
         };
         combo_plus {
             timeout-ms = <21>;
@@ -330,13 +330,13 @@
         };
         combo_grave {
             timeout-ms = <21>;
-            key-positions = <20 21>;  // Z+X
+            key-positions = <22 23>;  // C+V
             bindings = <&grave_fixed>;
         };
         combo_tilde {
             timeout-ms = <21>;
-            key-positions = <10 11>;  // A+S
-            bindings = <&tilde_hrm LS(LCTRL) 0>;
+            key-positions = <12 13>;  // D+F
+            bindings = <&tilde_hrm LA(LGUI) 0>;
         };
         combo_double_quote {
             timeout-ms = <21>;
