@@ -53,6 +53,20 @@ include:
 For more information on ZMK Modules and building locally, see [the ZMK docs page on modules.](https://zmk.dev/docs/features/modules)
 
 To customize behavior of the RGB LED, see [rgbled-widget documentation.](https://github.com/caksoylar/zmk-rgbled-widget)
+
+## Typing behavior
+
+Symbol combos use a 21ms window, work on every layer and ignore held Shift.
+`C+V`/`M+,` give `[`/`]`, `D+F`/`J+K` give `{`/`}`, and `E+R`/`U+I` give `(`/`)`.
+`Z+X`/`A+S` give grave/tilde, `.+/`/`L+\` give single/double quote,
+`X+C`/`,+.` give `-`/`=`, `S+D`/`K+L` give `_`/`+`, and `W+E`/`I+O` give `:`/`;`.
+Home-row combos tap their symbol on release; hold for 160ms or press another key
+while the pair is down for its modifiers instead (`S+D` gives Ctrl+Alt).
+Ctrl/Alt home-row keys have no prior-idle or quick-tap lockout.
+Tap Enter+Backspace for Caps Word; hold the pair for maintenance. Caps Word
+capitalizes letters through punctuation, navigation and editing, ending only on
+Space, Enter (including keypad Enter), Tab, or an explicit toggle off.
+
 # Dongle mode (PandaKB USB dongle)
 
 The keyboard can also run through [PandaKB's ZMK dongle](https://pandakb.com/shop/keyboard-kit/pandakb-zmk-split-keyboard-dongle/)
