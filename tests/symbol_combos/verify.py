@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Verify symbol combo definitions and run their native key-event test.
 
-The native fixture uses a 42-key mock matrix, so combo positions are
-checked against the Totem layout here and translated before comparing nodes.
+The native fixture uses a 42-key mock matrix, so physical combo positions are
+checked against the Forager layout and translated before comparing nodes.
 """
 
 import os
@@ -48,22 +48,22 @@ behaviors = (
     "semi_fixed",
 )
 combos = {
-    "combo_left_paren": ("2 3", "lpar_fixed", None),
-    "combo_right_paren": ("6 7", "rpar_fixed", None),
-    "combo_left_bracket": ("22 23", "lbkt_fixed", None),
-    "combo_right_bracket": ("26 27", "rbkt_fixed", None),
-    "combo_left_brace": ("12 13", "brace_left_hrm", None),
-    "combo_right_brace": ("16 17", "brace_right_hrm", None),
-    "combo_minus": ("21 22", "minus_fixed", None),
-    "combo_equal": ("27 28", "equal_fixed", None),
-    "combo_underscore": ("11 12", "underscore_hrm", None),
-    "combo_plus": ("17 18", "plus_hrm", None),
+    "combo_left_paren": ("3 4", "lpar_fixed", None),
+    "combo_right_paren": ("5 6", "rpar_fixed", None),
+    "combo_left_bracket": ("23 24", "lbkt_fixed", None),
+    "combo_right_bracket": ("25 26", "rbkt_fixed", None),
+    "combo_left_brace": ("13 14", "brace_left_hrm", None),
+    "combo_right_brace": ("15 16", "brace_right_hrm", None),
+    "combo_minus": ("22 23", "minus_fixed", None),
+    "combo_equal": ("28 29", "equal_fixed", None),
+    "combo_underscore": ("12 13", "underscore_hrm", None),
+    "combo_plus": ("18 19", "plus_hrm", None),
     "combo_grave": ("20 21", "grave_fixed", None),
     "combo_tilde": ("10 11", "tilde_hrm", None),
-    "combo_double_quote": ("18 19", "quote_hrm", None),
-    "combo_single_quote": ("28 29", "sqt_fixed", None),
-    "combo_colon": ("1 2", "colon_fixed", None),
-    "combo_semicolon": ("7 8", "semi_fixed", None),
+    "combo_double_quote": ("16 17", "quote_hrm", None),
+    "combo_single_quote": ("26 27", "sqt_fixed", None),
+    "combo_colon": ("2 3", "colon_fixed", None),
+    "combo_semicolon": ("6 7", "semi_fixed", None),
 }
 
 for keymap in (repo / "boards/shields/forager/forager.keymap",):

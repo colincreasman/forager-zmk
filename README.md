@@ -56,12 +56,14 @@ To customize behavior of the RGB LED, see [rgbled-widget documentation.](https:/
 
 ## Typing behavior
 
+![Current keymap and combos](docs/keymap.png)
+
 Symbol combos use a 21ms window, work on every layer and ignore held Shift.
-`C+V`/`M+,` give `[`/`]`, `D+F`/`J+K` give `{`/`}`, and `E+R`/`U+I` give `(`/`)`.
-`Z+X`/`A+S` give grave/tilde, `.+/`/`L+\` give single/double quote,
-`X+C`/`,+.` give `-`/`=`, `S+D`/`K+L` give `_`/`+`, and `W+E`/`I+O` give `:`/`;`.
+`V+B`/`N+M` give `[`/`]`, `F+G`/`H+J` give `{`/`}`, and `R+T`/`Y+U` give `(`/`)`.
+`Z+X`/`A+S` give grave/tilde, `M+,`/`J+K` give single/double quote,
+`C+V`/`.+/` give `-`/`=`, `D+F`/`L+\` give `_`/`+`, and `E+R`/`U+I` give `:`/`;`.
 Home-row combos tap their symbol on release; hold for 160ms or press another key
-while the pair is down for its modifiers instead (`S+D` gives Ctrl+Alt).
+while the pair is down for its modifiers instead (`D+F` gives Alt+GUI).
 Ctrl/Alt home-row keys have no prior-idle or quick-tap lockout.
 Tap Enter+Backspace for Caps Word; hold the pair for maintenance. Caps Word
 capitalizes letters through punctuation, navigation and editing, ending only on

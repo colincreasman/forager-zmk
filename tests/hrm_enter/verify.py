@@ -44,10 +44,13 @@ for keymap in (repo / "boards/shields/forager/forager.keymap",):
             sys.exit(f"Shortcut home-row mod {binding} is missing from {keymap}")
     if "&lt L1 RET &shift_tab LSHFT TAB &lt L1 SPACE  &kp BSPC" not in source:
         sys.exit(f"Enter/L1 or Backspace thumb binding is missing from {keymap}")
-    expected = node(fixture, "combo_underscore").replace("<102>", "<1112>")
+    expected = node(fixture, "combo_tilde").replace("<310>", "<1011>")
+    if node(source, "combo_tilde") != expected:
+        sys.exit(f"Tilde combo in {keymap} differs from the native test")
+    expected = node(fixture, "combo_underscore").replace("<20>", "<1213>")
     if node(source, "combo_underscore") != expected:
-        sys.exit(f"Ctrl+Alt combo in {keymap} differs from the native test")
-if node(combo_template, "underscore_hrm") != node(fixture, "underscore_hrm"):
+        sys.exit(f"Alt+GUI combo in {keymap} differs from the native test")
+if node(combo_template, "tilde_hrm") != node(fixture, "tilde_hrm"):
     sys.exit("Home-row combo timing differs from the native test")
 zmk = os.environ.get("ZMK_SRC_DIR")
 if not zmk:

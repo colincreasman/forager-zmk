@@ -280,53 +280,53 @@
         // Symbol combos work on every layer and ignore held Shift.
         combo_left_paren {
             timeout-ms = <21>;
-            key-positions = <2 3>;  // E+R
+            key-positions = <3 4>;  // R+T
             bindings = <&lpar_fixed>;
         };
         combo_right_paren {
             timeout-ms = <21>;
-            key-positions = <6 7>;  // U+I
+            key-positions = <5 6>;  // Y+U
             bindings = <&rpar_fixed>;
         };
         combo_left_bracket {
             timeout-ms = <21>;
-            key-positions = <22 23>;  // C+V
+            key-positions = <23 24>;  // V+B
             bindings = <&lbkt_fixed>;
         };
         combo_right_bracket {
             timeout-ms = <21>;
-            key-positions = <26 27>;  // M+COMMA
+            key-positions = <25 26>;  // N+M
             bindings = <&rbkt_fixed>;
         };
         combo_left_brace {
             timeout-ms = <21>;
-            key-positions = <12 13>;  // D+F
-            bindings = <&brace_left_hrm LA(LGUI) 0>;
+            key-positions = <13 14>;  // F+G
+            bindings = <&brace_left_hrm LGUI 0>;
         };
         combo_right_brace {
             timeout-ms = <21>;
-            key-positions = <16 17>;  // J+K
-            bindings = <&brace_right_hrm RG(RALT) 0>;
+            key-positions = <15 16>;  // H+J
+            bindings = <&brace_right_hrm RGUI 0>;
         };
         combo_minus {
             timeout-ms = <21>;
-            key-positions = <21 22>;  // X+C
+            key-positions = <22 23>;  // C+V
             bindings = <&minus_fixed>;
         };
         combo_equal {
             timeout-ms = <21>;
-            key-positions = <27 28>;  // COMMA+.
+            key-positions = <28 29>;  // ./
             bindings = <&equal_fixed>;
         };
         combo_underscore {
             timeout-ms = <21>;
-            key-positions = <11 12>;  // S+D
-            bindings = <&underscore_hrm LC(LALT) 0>;
+            key-positions = <12 13>;  // D+F
+            bindings = <&underscore_hrm LA(LGUI) 0>;
         };
         combo_plus {
             timeout-ms = <21>;
-            key-positions = <17 18>;  // K+L
-            bindings = <&plus_hrm RA(RCTRL) 0>;
+            key-positions = <18 19>;  // L+backslash
+            bindings = <&plus_hrm RS(RCTRL) 0>;
         };
         combo_grave {
             timeout-ms = <21>;
@@ -340,22 +340,22 @@
         };
         combo_double_quote {
             timeout-ms = <21>;
-            key-positions = <18 19>;  // L+backslash
-            bindings = <&quote_hrm RS(RCTRL) 0>;
+            key-positions = <16 17>;  // J+K
+            bindings = <&quote_hrm RG(RALT) 0>;
         };
         combo_single_quote {
             timeout-ms = <21>;
-            key-positions = <28 29>;  // ./
+            key-positions = <26 27>;  // M+COMMA
             bindings = <&sqt_fixed>;
         };
         combo_colon {
             timeout-ms = <21>;
-            key-positions = <1 2>;  // W+E
+            key-positions = <2 3>;  // E+R
             bindings = <&colon_fixed>;
         };
         combo_semicolon {
             timeout-ms = <21>;
-            key-positions = <7 8>;  // I+O
+            key-positions = <6 7>;  // U+I
             bindings = <&semi_fixed>;
         };
         // Enter/L1 and Backspace are also the outer thumbs, so one combo
