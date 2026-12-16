@@ -61,7 +61,7 @@ To customize behavior of the RGB LED, see [rgbled-widget documentation.](https:/
 Symbol combos use a 21ms window, work on every layer and ignore held Shift.
 Brackets sit on the right half: `N+M`/`M+,` give `[`/`]`, `H+J`/`J+K` give
 `(`/`)`, and `Y+U`/`U+I` give `{`/`}`. `D+F`/`,+.` give `-`/`'` and
-`C+V`/`K+L` give `_`/`"`. On the left, `S+D`/`X+C` give `+`/`=`, `V+B` gives `` ` `` and `F+G` gives `~`.
+`C+V`/`K+L` give `_`/`"`. On the left, `W+E`/`E+R` give `:`/`;`, `S+D`/`X+C` give `+`/`=`, `V+B` gives `` ` `` and `F+G` gives `~`.
 Home-row combos tap their symbol on release; hold for 160ms or press another key
 while the pair is down for its modifiers instead (`D+F` and `J+K` give Alt+GUI).
 Ctrl/Alt home-row keys have no prior-idle or quick-tap lockout.

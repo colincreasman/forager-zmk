@@ -328,6 +328,16 @@
             key-positions = <11 12>;  // S+D
             bindings = <&plus_hrm LC(LALT) 0>;
         };
+        combo_semicolon {
+            timeout-ms = <21>;
+            key-positions = <2 3>;  // E+R
+            bindings = <&semi_fixed>;
+        };
+        combo_colon {
+            timeout-ms = <21>;
+            key-positions = <1 2>;  // W+E
+            bindings = <&colon_fixed>;
+        };
         combo_equal {
             timeout-ms = <21>;
             key-positions = <21 22>;  // X+C
