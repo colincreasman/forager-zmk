@@ -325,8 +325,8 @@
         };
         combo_plus {
             timeout-ms = <21>;
-            key-positions = <2 3>;  // E+R
-            bindings = <&plus_fixed>;
+            key-positions = <11 12>;  // S+D
+            bindings = <&plus_hrm LC(LALT) 0>;
         };
         combo_grave {
             timeout-ms = <21>;
