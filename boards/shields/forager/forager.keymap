@@ -323,6 +323,16 @@
             key-positions = <11 12>;  // S+D
             bindings = <&underscore_hrm LC(LALT) 0>;
         };
+        combo_grave {
+            timeout-ms = <21>;
+            key-positions = <23 24>;  // V+B
+            bindings = <&grave_fixed>;
+        };
+        combo_tilde {
+            timeout-ms = <21>;
+            key-positions = <13 14>;  // F+G
+            bindings = <&tilde_hrm LGUI 0>;
+        };
         combo_double_quote {
             timeout-ms = <21>;
             key-positions = <17 18>;  // K+L
