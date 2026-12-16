@@ -328,6 +328,11 @@
             key-positions = <11 12>;  // S+D
             bindings = <&plus_hrm LC(LALT) 0>;
         };
+        combo_equal {
+            timeout-ms = <21>;
+            key-positions = <21 22>;  // X+C
+            bindings = <&equal_fixed>;
+        };
         combo_grave {
             timeout-ms = <21>;
             key-positions = <23 24>;  // V+B
