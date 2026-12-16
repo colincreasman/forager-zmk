@@ -313,20 +313,20 @@
             key-positions = <21 22>;  // X+C
             bindings = <&minus_fixed>;
         };
-        combo_equal {
+        combo_single_quote {
             timeout-ms = <21>;
             key-positions = <27 28>;  // COMMA+.
-            bindings = <&equal_fixed>;
+            bindings = <&sqt_fixed>;
         };
         combo_underscore {
             timeout-ms = <21>;
             key-positions = <11 12>;  // S+D
             bindings = <&underscore_hrm LC(LALT) 0>;
         };
-        combo_plus {
+        combo_double_quote {
             timeout-ms = <21>;
             key-positions = <17 18>;  // K+L
-            bindings = <&plus_hrm RA(RCTRL) 0>;
+            bindings = <&quote_hrm RA(RCTRL) 0>;
         };
         // Enter/L1 and Backspace are also the outer thumbs, so one combo
         // does both: tap them together once for Caps Word, or hold both
