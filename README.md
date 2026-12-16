@@ -59,7 +59,7 @@ To customize behavior of the RGB LED, see [rgbled-widget documentation.](https:/
 ![Current keymap and combos](docs/keymap.png)
 
 Symbol combos use a 21ms window, work on every layer and ignore held Shift.
-`V+B`/`N+M` give `[`/`]`, `F+G`/`H+J` give `{`/`}`, and `R+T`/`Y+U` give `(`/`)`.
+`V+B`/`N+M` give `[`/`]`, `F+G`/`H+J` give `(`/`)`, and `R+T`/`Y+U` give `{`/`}`.
 `C+V`/`D+F` give grave/tilde, `M+,`/`J+K` give single/double quote,
 `Z+X`/`.+/` give `-`/`=`, `A+S`/`L+\` give `_`/`+`, and `E+R`/`U+I` give `:`/`;`.
 Home-row combos tap their symbol on release; hold for 160ms or press another key
