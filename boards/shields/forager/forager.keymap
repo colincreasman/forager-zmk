@@ -330,12 +330,12 @@
         };
         combo_semicolon {
             timeout-ms = <21>;
-            key-positions = <2 3>;  // E+R
+            key-positions = <3 4>;  // R+T
             bindings = <&semi_fixed>;
         };
         combo_colon {
             timeout-ms = <21>;
-            key-positions = <1 2>;  // W+E
+            key-positions = <2 3>;  // E+R
             bindings = <&colon_fixed>;
         };
         combo_equal {
