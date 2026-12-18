@@ -426,7 +426,9 @@
         // the pair starts Caps Word instead. This leaves the center Shift + L1 thumb
         // chord completely untouched. The bootloader holds sit on Q/P; hold
         // the corresponding side for two seconds to enter that half's UF2
-        // bootloader. Bluetooth clear is on K.
+        // bootloader. Bluetooth clear is on G, next to the profile keys. W/E
+        // raise/lower brightness and U/I/O are mute, volume up and volume down.
+        // The bottom row is a standard 1-9,0 number row from Z to /.
         //
         // `T` is a third 2s bootloader hold, for the USB dongle in dongle mode
         // (the left half when standalone). It sits on the inner column, between
@@ -434,9 +436,9 @@
         layer_three {
             display-name = "SYS";
             bindings = <
-                &bhold &none &none &none &bhold_dongle   &none &none &none &none &bhold
-                &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &none   &none &none &bt BT_CLR &none &none
-                &none &none &none &none &none   &none &none &none &none &none
+                &bhold &kp C_BRI_UP &kp C_BRI_DN &none &bhold_dongle   &none &kp C_MUTE &kp C_VOL_UP &kp C_VOL_DN &bhold
+                &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_CLR   &none &none &none &none &none
+                &kp N1 &kp N2 &kp N3 &kp N4 &kp N5   &kp N6 &kp N7 &kp N8 &kp N9 &kp N0
                       &none &trans              &trans &none
             >;
         };
