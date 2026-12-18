@@ -42,8 +42,8 @@ for keymap in (repo / "boards/shields/forager/forager.keymap",):
         sys.exit(f"Caps Word combo must use Enter (30) and Backspace (33) in {keymap}")
     translated = (
         combo.replace("<3033>", "<67>")
-        .replace("&caps_sysL30", "&caps_sys20")
-        .replace("<L0L1L2>", "<01>")
+        .replace("&caps_sysL20", "&caps_sys20")
+        .replace("<L0L1>", "<01>")
     )
     if translated != node(fixture, "combo_caps_word_maintenance"):
         sys.exit(f"Caps Word combo in {keymap} differs from the native test")

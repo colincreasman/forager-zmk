@@ -30,7 +30,6 @@
 #define L0 0
 #define L1 1
 #define L2 2
-#define L3 3
 
 // Layer-tap, used by the left Enter/L1 and right Space/L1 thumbs.
 //
@@ -364,8 +363,8 @@
         combo_caps_word_maintenance {
             timeout-ms = <21>;
             key-positions = <30 33>;
-            bindings = <&caps_sys L3 0>;
-            layers = <L0 L1 L2>;
+            bindings = <&caps_sys L2 0>;
+            layers = <L0 L1>;
         };
     };
 
@@ -404,23 +403,6 @@
             >;
         };
 
-
-
-        layer_two {
-            display-name = "MED";
-            bindings = <
-        //     ╭───────────┬───────────┬───────────┬───────────┬───────────╮   ╭───────────┬───────────┬───────────┬───────────┬───────────╮
-                &trans      &trans      &trans      &trans      &trans          &kp C_PREV  &kp C_PP    &kp C_NEXT  &kp C_VOL_DN   &kp C_VOL_UP
-        //     ├───────────├───────────├───────────├───────────├───────────┤   ├───────────├───────────├───────────├───────────├───────────┤
-                &trans      &trans      &trans      &trans      &trans          &trans      &trans      &trans      &kp C_BRI_DN   &kp C_BRI_UP
-        //     ├───────────├───────────├───────────├───────────├───────────┤   ├───────────├───────────├───────────├───────────├───────────┤
-                &trans      &trans      &trans      &trans      &trans          &trans      &trans      &trans      &trans      &trans
-        //     ╰───────────┴───────────┴───────────├───────────├───────────┼───────────┤   ├───────────├───────────┼───────────┴───────────┴───────────╯
-                                                   &trans      &trans          &trans      &trans
-        //                                         ╰───────────┴───────────╯   ╰───────────┴───────────╯
-            >;
-        };
-
         // Dedicated maintenance layer. Press both outer thumbs (positions
         // 30 and 33) together and hold them to activate it; a quick tap of
         // the pair starts Caps Word instead. This leaves the center Shift + L1 thumb
@@ -433,7 +415,7 @@
         // `T` is a third 2s bootloader hold, for the USB dongle in dongle mode
         // (the left half when standalone). It sits on the inner column, between
         // the two halves' pinky holds, like the dongle sits between the halves.
-        layer_three {
+        layer_two {
             display-name = "SYS";
             bindings = <
                 &bhold &kp C_BRI_UP &kp C_BRI_DN &none &bhold_dongle   &none &kp C_MUTE &kp C_VOL_UP &kp C_VOL_DN &bhold
