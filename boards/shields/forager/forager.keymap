@@ -220,6 +220,30 @@
             bindings = <&kp>, <&kp>;
         };
 
+        // SYS keeps the home-row-mod holds: tapping a profile key selects that
+        // Bluetooth profile, holding it gives the usual modifier.
+        bt_select: bt_select {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            bindings = <&macro_param_1to2>, <&bt BT_SEL MACRO_PLACEHOLDER>;
+        };
+        hml_bt: home_row_mod_left_bt_select {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <190>;
+            quick-tap-ms = <120>;
+            require-prior-idle-ms = <100>;
+            bindings = <&kp>, <&bt_select>;
+        };
+        hmd_bt: home_row_mod_d_bt_select {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <160>;
+            bindings = <&kp>, <&bt_select>;
+        };
+
         // Software bootloader entry for the maintenance layer. This uses a
         // dedicated long-press behavior instead of `zmk,behavior-hold-tap`.
         // Both inner thumbs are hold-tap keys, and ZMK v0.3 rejects a second
@@ -408,7 +432,8 @@
         // the pair starts Caps Word instead. This leaves the center Shift + L1 thumb
         // chord completely untouched. The bootloader holds sit on Q/P; hold
         // the corresponding side for two seconds to enter that half's UF2
-        // bootloader. Bluetooth clear is on G, next to the profile keys. W/E
+        // bootloader. Bluetooth clear is on G, next to the profile keys, and the
+        // home row keeps its Shift/Ctrl/Alt/GUI holds. W/E
         // raise/lower brightness and U/I/O are mute, volume up and volume down.
         // The bottom row is a standard 1-9,0 number row from Z to /.
         //
@@ -419,7 +444,7 @@
             display-name = "SYS";
             bindings = <
                 &bhold &kp C_BRI_UP &kp C_BRI_DN &none &bhold_dongle   &none &kp C_MUTE &kp C_VOL_UP &kp C_VOL_DN &bhold
-                &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_CLR   &none &none &none &none &none
+                &hml_bt LSHFT 0 &hmd_bt LCTRL 1 &hmd_bt LALT 2 &hml_bt LGUI 3 &bt BT_CLR   &none &kp RGUI &kp RALT &kp RCTRL &kp RSHFT
                 &kp N1 &kp N2 &kp N3 &kp N4 &kp N5   &kp N6 &kp N7 &kp N8 &kp N9 &kp N0
                       &none &trans              &trans &none
             >;
