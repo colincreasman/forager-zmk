@@ -18,7 +18,7 @@ bindings = [" ".join(binding.split()) for binding in bindings]
 expected = {
     0: "&kp N1", 1: "&kp N2", 2: "&kp N3", 3: "&kp N4", 4: "&kp N5",
     5: "&kp N6", 6: "&kp N7", 7: "&kp N8", 8: "&kp N9", 9: "&kp N0",
-    15: "&kp LEFT", 16: "&kp DOWN", 17: "&kp UP", 18: "&kp RIGHT",
+    16: "&kp LEFT", 17: "&kp DOWN", 18: "&kp UP", 19: "&kp RIGHT",
     20: "&kp EXCL", 21: "&kp AT", 22: "&kp HASH", 23: "&kp DLLR", 24: "&kp PRCNT",
     25: "&kp CARET", 26: "&kp AMPS", 27: "&kp ASTRK", 28: "&kp LPAR", 29: "&kp RPAR",
 }

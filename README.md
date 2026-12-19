@@ -69,7 +69,7 @@ Tap Enter+Backspace for Caps Word; hold the pair for maintenance. Caps Word
 capitalizes letters through punctuation, navigation and editing, ending only on
 Space, Enter (including keypad Enter), Tab, or an explicit toggle off.
 
-L1 has a number row (`1`–`0`) on Q–P, vim arrows on H/J/K/L and the shifted
+L1 has a number row (`1`–`0`) on Q–P, arrows on J/K/L/`\` and the shifted
 symbols `!@#$%^&*()` on Z–/. Every other L1 key, including the home-row
 modifiers on A/S/D/F, falls through to L0.
 
