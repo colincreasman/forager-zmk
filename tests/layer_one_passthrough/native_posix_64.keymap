@@ -5,7 +5,7 @@
     rows = <4>;
     columns = <10>;
     events = <
-        // Hold Space/L1: symbol row, vim arrows on H/J/K/L, then the number row.
+        // Hold Space/L1: number row, vim arrows on H/J/K/L, then the symbol row.
         ZMK_MOCK_PRESS(3,2,200)
         ZMK_MOCK_PRESS(0,0,30) ZMK_MOCK_RELEASE(0,0,30) ZMK_MOCK_PRESS(0,1,30) ZMK_MOCK_RELEASE(0,1,30)
         ZMK_MOCK_PRESS(0,2,30) ZMK_MOCK_RELEASE(0,2,30) ZMK_MOCK_PRESS(0,3,30) ZMK_MOCK_RELEASE(0,3,30)
