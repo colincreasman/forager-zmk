@@ -69,9 +69,9 @@ Tap Enter+Backspace for Caps Word; hold the pair for maintenance. Caps Word
 capitalizes letters through punctuation, navigation and editing, ending only on
 Space, Enter (including keypad Enter), Tab, or an explicit toggle off.
 
-L1 changes only the left-hand numpad (`1`–`3` on W/E/R, `4`–`6` on S/D/F,
-`7`–`0` on X/C/V/B) and the I/J/K/L arrow T. Every other L1 binding falls
-through to L0, so letters and punctuation still work while the L1 thumb is held.
+L1 has the shifted symbols `!@#$%^&*()` on Q–P, vim arrows on H/J/K/L and a
+number row (`1`–`0`) on Z–/. Every other L1 key, including the home-row
+modifiers on A/S/D/F, falls through to L0.
 
 # Dongle mode (PandaKB USB dongle)
 
